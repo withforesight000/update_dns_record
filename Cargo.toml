@@ -9,7 +9,7 @@ edition = "2021"
 clap = { version = "4.6", features = ["derive", "env"] }
 http = "1.5"
 local-ip-address = "0.6"
-nix = { version = "0.31", features = ["fs"] }
+nix = { version = "0.32", features = ["fs"] }
 # workaround for crosscompile
 reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls"] }
 serde = { version = "1.0", features = ["derive"] }
